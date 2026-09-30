@@ -1,0 +1,7 @@
+cd "C:\Users\bruno\Documents\RPA_Task"
+@"
+.venv/
+__pycache__/
+*.py[cod]
+.env
+"@ | Set-Content .gitignore
